@@ -2,21 +2,23 @@
 module.exports = {
   content: ['index.html'],
   theme: {
-    container:{
+    container: {
       center: true,
-      padding: '16px'
+      padding: '16px',
+    },
+    fontFamily: {
+      sans: ['Inter', 'sans-serif'],
     },
     extend: {
-      colors:{
+      colors: {
         primary: '#2563eb',
         secondary: '#475569',
         dark: '#0f172a',
       },
-      screens:{
-        '2xl' : '1320px',
+      screens: {
+        '2xl': '1320px',
       },
     },
   },
   plugins: [],
 }
-
